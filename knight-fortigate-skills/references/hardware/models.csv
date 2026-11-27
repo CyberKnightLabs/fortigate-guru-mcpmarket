@@ -1,0 +1,4 @@
+model,soc_or_np,ram_gb,fw_throughput_gbps,ips_throughput_gbps,max_concurrent_sessions,max_ipsec_tunnels,max_firewall_policies,vdom_default_max,oob_mgmt_port,notes,source
+FG-40F,,,,,,,,,,,TODO from datasheet
+FG-60E,,,,,,,,,,,TODO from datasheet
+FG-70G,,,,,,,,,,,TODO from datasheet

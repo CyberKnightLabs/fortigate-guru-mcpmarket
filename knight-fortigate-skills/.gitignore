@@ -1,0 +1,28 @@
+# Generated on the user's computer by scripts/fetch_docs.py. Never commit these:
+# the Fortinet manuals are Fortinet's copyright, and the rest is local state.
+.venv/
+.cache/
+.docs-state.json
+.docs-dir
+.docs-declined
+.mcp-declined
+.hook-declined
+.write-test
+.install.log
+__pycache__/
+*.pyc
+*.pdf
+*.sqlite
+.DS_Store
+
+# Converted manuals: every folder in references/ except the ones that ship with the skill
+references/*/
+!references/lessons/
+!references/playbooks/
+!references/user-actions/
+!references/versions/
+!references/hardware/
+!references/cheatsheet/
+
+# the redacted cheat sheets ship with their search index
+!references/cheatsheet/user/index.sqlite
